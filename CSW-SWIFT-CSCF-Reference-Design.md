@@ -545,9 +545,9 @@ tickets, timelines, and third-party forensics.
 
 ## Related Frameworks
 
-- [PCI DSS v4.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Technical-Runbook.md) — technical overlap in segmentation and logging narratives for hybrid banking stacks.
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) — ISMS-aligned evidence packaging.
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — control families helpful for mapping CSP evidence into federal-style audits.
+- [PCI DSS v4.0](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Reference-Design.md) — technical overlap in segmentation and logging narratives for hybrid banking stacks.
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) — ISMS-aligned evidence packaging.
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — control families helpful for mapping CSP evidence into federal-style audits.
 
 ---
 
@@ -563,4 +563,4 @@ tickets, timelines, and third-party forensics.
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
